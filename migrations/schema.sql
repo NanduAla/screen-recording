@@ -1,0 +1,7 @@
+CREATE TABLE recordings (
+  id SERIAL PRIMARY KEY,
+  filename VARCHAR(255),
+  size INT,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  url VARCHAR(255)
+);
